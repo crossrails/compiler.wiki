@@ -1,7 +1,7 @@
 
 
 Global options:
-| Option                                         | Description -----------------------------------------------|-----------|--------------------------------|----------------------------------------------------------------------| Type      | Default                        | 
+| Option | Description | Type | Default | | ------ | ----------- | ---- | ------- |
   -p, --project     Path to a xrails.json project config file (or to a directory
 
                     containing one)                                     [string]
@@ -25,7 +25,7 @@ Global options:
 
 
 Swift options:
-|Option                                         | Description -----------------------------------------------|-----------|--------------------------------|----------------------------------------------------------------------| Type      | Default                        | 
+| Option | Description | Type | Default | | ------ | ----------- | ---- | ------- |
   --swift                     Compile source to swift (enabled automatically if
 
                               any swift option specified e.g. swift.outDir=gen)
@@ -45,7 +45,7 @@ Swift options:
 
 
 Java options:
-|Option                                         | Description -----------------------------------------------|-----------|--------------------------------|----------------------------------------------------------------------| Type      | Default                        | 
+| Option | Description | Type | Default | | ------ | ----------- | ---- | ------- |
   --java              Compile source to java (enabled automatically if any java
 
                       option specified e.g. java.outDir=gen)
@@ -59,7 +59,7 @@ Java options:
 
 
 General options:
-|Option                                         | Description -----------------------------------------------|-----------|--------------------------------|----------------------------------------------------------------------| Type      | Default                        | 
+| Option | Description | Type | Default | | ------ | ----------- | ---- | ------- |
   --outDir         Redirect output structure to a directory
 
                                                          [string] [default: "."]
