@@ -1,7 +1,6 @@
 
 
 Global options:
-
 Option                                         | Description -----------------------------------------------|-----------|--------------------------------|----------------------------------------------------------------------| Type      | Default                        | 
   -p, --project     Path to a xrails.json project config file (or to a directory
 
