@@ -4,6 +4,7 @@
 
 | Option | Description | Type | Default |
 | --- | --- | --- |
+| -p, --project | Path to a xrails.json project config file (or to a directory containing one) | [string] | |
   -p, --project     Path to a xrails.json project config file (or to a directory containing one)  [string]
   -l, --logLevel    Set the complier log level  [choices: "debug", "info", "warning", "error"] [default: "warning"]
   -h, --help        Show help  [boolean]
