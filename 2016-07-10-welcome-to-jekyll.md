@@ -12,7 +12,7 @@
 | Option | Description | Type | Default |
 | --- | --- | --- | --- |
 |  --swift                     |  Compile source to swift (enabled automatically if any swift option specified e.g. swift.outDir=gen) |
-|  --swift.javascriptcore      |  Compile source to use the JavaScriptCore engine under the hood [default] |
+|  --swift.javascriptcore      |  Compile source to use the JavaScriptCore engine under the hood  |
 |  --swift.bundleId            |  The id of the bundle containing the javascript source file, omit to use the main bundle  |  string |
 |  --swift.omitArgumentLabels  |  Prefix all function arguments with _  |  boolean |  |  false |
 
@@ -20,7 +20,7 @@
 | Option | Description | Type | Default |
 | --- | --- | --- | --- |
 |  --java              |  Compile source to java (enabled automatically if any java option specified e.g. java.outDir=gen) |
-|  --java.nashorn      |  Compile source to use the Nashorn engine under the hood, requires Java SE/EE [default] |
+|  --java.nashorn      |  Compile source to use the Nashorn engine under the hood, requires Java SE/EE  |
 |  --java.basePackage  |  The base package to root the output structure in  |  string |
 
 ### General options:
