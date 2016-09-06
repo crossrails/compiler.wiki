@@ -1,6 +1,4 @@
 
-Test
-
 ### Global options:
 | Option | Type | Description |
 | --- | --- | --- |
