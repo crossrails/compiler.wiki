@@ -15,7 +15,7 @@
 | Option | Type | Description |
 | --- | --- | --- |
 | `  --swift                    ` | `null` |  Compile source to swift (enabled automatically if any swift option specified e.g. swift.emit=gen) |
-| `  --swift.javascriptcore     ` | `default` |  Compile source to use the JavaScriptCore engine under the hood  |
+| `  --swift.javascriptcore     ` | `default engine` |  Compile source to use the JavaScriptCore engine under the hood  |
 | `  --swift.bundleId           ` | `string` |  The id of the bundle containing the JS source file, omit to use the main bundle   |
 | `  --swift.omitArgumentLabels ` | `boolean` |  Prefix all function arguments with _ , defaults to false |
 
