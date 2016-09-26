@@ -35,5 +35,6 @@
 | `  --emitWrapper ` | `boolean` |  Copy the JS engine wrapper into the compiled output, specify a path to override default location, defaults to true |
 |Options:|
 | `  --exclude ` | `array` |  A list of glob file patterns of source files to exlude from compliation  , defaults to "node_modules/**","bower_components/**","jspm_package/**" |
+| `  --lib     ` | `array` |  List of built-in API groups you expect your runtime support, any of dom, webworker, es5, es6 / es2015, es2015.core, es2015.collection, es2015.iterable, es2015.promise, es2015.proxy, es2015.reflect, es2015.generator, es2015.symbol, es2015.symbol.wellknown,es2016, es2016.array.include, es2017, es2017.object, es2017.sharedmemory, scripthost   |
 
-General options can be applied globally or to any language or engine, e.g. swift.emit or swift.javascriptcore.emit
+
