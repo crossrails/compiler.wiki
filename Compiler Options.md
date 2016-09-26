@@ -33,5 +33,7 @@
 | `  --emit        ` | `boolean` |  Emit compiled output, defaults to beside the input files, specify a path to override location, defaults to true |
 | `  --emitJS      ` | `boolean` |  Copy the input JS file into the compiled output, specify a path to override default location, defaults to true |
 | `  --emitWrapper ` | `boolean` |  Copy the JS engine wrapper into the compiled output, specify a path to override default location, defaults to true |
+|Options:|
+| `  --exclude ` | `array` |  A list of glob file patterns of source files to exlude from compliation  , defaults to "node_modules/**","bower_components/**","jspm_package/**" |
 
 General options can be applied globally or to any language or engine, e.g. swift.emit or swift.javascriptcore.emit
