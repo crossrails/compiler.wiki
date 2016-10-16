@@ -7,7 +7,7 @@
 | `  -l, --logLevel    ` | `choices: "debug", "info", "warning", "error"` |  Set the complier log level  , defaults to "warning" |
 | `  -h, --help        ` | `boolean` |  Show help   |
 | `  -v, --version     ` | `boolean` |  Show version number   |
-| `  --exclude         ` | `array` |  A list of glob file patterns matching source files to exlude from compliation  , defaults to "node_modules/**","bower_components/**","jspm_package/**" |
+| `  --exclude         ` | `array` |  A list of glob file patterns matching source files to exlude from compliation  , defaults to "**/node_modules/**","**/bower_components/**","**/jspm_package/**" |
 | `  --lib             ` | `array` |  List of built-in API groups you expect your runtime support, any of dom, webworker, es5, es6 / es2015, es2015.core, es2015.collection, es2015.iterable, es2015.promise, es2015.proxy, es2015.reflect, es2015.generator, es2015.symbol, es2015.symbol.wellknown,es2016, es2016.array.include, es2017, es2017.object, es2017.sharedmemory, scripthost   |
 | `  --charset         ` | `string` |  The character set of the input files  , defaults to "utf8" |
 | `  --sourceMap       ` | `file.js` |  Path to the source map of the input file, defaults to [file.js].map , defaults to string |
